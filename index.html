@@ -6,6 +6,9 @@
     <link href="https://fonts.googleapis.com/css2?family=Dongle&family=Euphoria+Script&family=Reenie+Beanie&display=swap" rel="stylesheet">
     <style>
       /*dongle is sans serif and the other two fonts is cursive*/
+      html{
+        scroll-behavior: smooth;
+      }
       body {
         margin: 0;
         background-color: #FEF9FF;
@@ -67,7 +70,9 @@
         color: #C3EDFF;
         text-decoration: underline;
       }
-
+ #home{
+        scroll-margin-top: 90px;
+      }
       .main-image {
         position: relative;
         width: 100%;
@@ -93,6 +98,9 @@
         gap: 20px;
         align-items: center;
         margin: 80px 0;
+      }
+      #about{
+        scroll-margin-top: 90px;
       }
       .about-card h1{
         font-family: "Euphoria Script", cursive;
@@ -128,6 +136,7 @@
         <nav>
           <ul class="nav-links">
             <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
             <li><a href="#works">Work</a></li>
             <li><a href="#extras">Extras</a></li>
             <li><a href="#contact">Contact</a></li>
@@ -149,7 +158,10 @@
 
           </div>
         </div>
-        <div class="two-col-grid">
+      </section>
+      
+      <section id="about" class="about-section">
+                <div class="two-col-grid">
           <div class="about-image">
             <img src="image_1.jpg" alt="second image of me sitting but more front view" width="400">
           </div>
