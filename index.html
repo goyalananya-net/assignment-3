@@ -6,13 +6,39 @@
 <link href="https://fonts.googleapis.com/css2?family=Dongle&family=Euphoria+Script&family=Reenie+Beanie&display=swap" rel="stylesheet">
     <style>
 /*dongle is sans serif and the other two fonts is cursive*/
-      
+      .navbar{
+        background-color: #AF125A;
+        width: 100%;
+        position: sticky;
+        top: 0;
+        padding: 12px 0;
+      }
+      .nav-container{
+        width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+  align-items: center;
+      }
+      .nav-logo{
+  font-family: "Euphoria Script", cursive;
+  font-size: 32px;
+color: #FEF9FF;
+       font-style: bold;
+        padding: 10px;
+      }
+      .nav-links{
+        list-style: none;
+        padding: 10px;
+        display: flex;
+        gap: 30px;
+      }
     </style>
   </head>
   <body>
 <header class="navbar">
     <div class="nav-container">
-      <a href="#home" class="nav-logo">Ananya Goyal</a>
+      <span href="#home" class="nav-logo">Ananya Goyal</span>
       <nav>
         <ul class="nav-links">
           <li><a href="#home">Home</a></li>
