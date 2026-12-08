@@ -12,6 +12,7 @@
         color: #101935;
         font-family: 'Dongle', sans-serif;
         font-size: 22px;
+        font-weight: normal;
       }
 
       .container {
@@ -24,6 +25,7 @@
         width: 100%;
         position: sticky;
         top: 0;
+        z-index: 1000;
         padding: 12px 0;
       }
 
@@ -85,6 +87,38 @@
         margin: 0;
         line-height: 0.9;
       }
+      .two-col-grid{
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        gap: 20px;
+        align-items: center;
+        margin: 80px 0;
+      }
+      .about-card h1{
+        font-family: "Euphoria Script", cursive;
+        font-size: 64px;
+        margin: 0;
+        font-weight: normal;
+      }
+      .about-card {
+        background-color: #AF125A;
+        color: #FEF9FF;
+        border-radius: 20px;
+        padding: 20px;
+      }
+      .about-card h2{
+        font-family: "Reenie Beanie", cursive;
+        font-weight: normal;
+        font-size: 40px;
+        margin: 0;
+      }
+      .highlight-name{
+        font-family: "Euphoria Script", cursive;
+      }
+      .about-image img{
+        margin-top: 50px;
+        border-radius: 500px;
+      }
     </style>
   </head>
   <body>
@@ -115,10 +149,22 @@
 
           </div>
         </div>
-        <div class=two-col-grid>
+        <div class="two-col-grid">
           <div class="about-image">
-          <img src="ananya image 1.JPG" alt="second image of me sitting but more front view" width="400">
+            <img src="image_1.jpg" alt="second image of me sitting but more front view" width="400">
           </div>
+          <div class="about-card">
+            <h1>
+              hello, world!
+            </h1>
+            <h2>my name is <span class="highlight-name">Ananya,</span></h2>
+            <p>
+              and i am an artist by all definitions! whether it’s graphics, drawings, videos, or even ideas, i spend majority of my free time outside of classes thinking about my next project (which gets added to the list of all the other projects i still have to start...). <br>
+              i am a second year GBDA student at the University of Waterloo, and am based in Toronto and Markham, Ontario!
+
+            </p>
+          </div>
+        </div>
       </section>
     </main>
   </body>
