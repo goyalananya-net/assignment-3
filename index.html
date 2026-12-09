@@ -41,7 +41,7 @@
         align-items: center;
       }
 
-      .nav-logo {
+      .logo {
         font-family: "Euphoria Script", cursive;
         font-size: 32px;
         color: #FEF9FF;
@@ -137,12 +137,267 @@
         margin-top: 50px;
         border-radius: 500px;
       }
+
+      #works {
+        scroll-margin-top: 110px;
+      }
+
+      .section-banner {
+        background-color: #88DBDF;
+        color: #101935;
+        font-family: "Reenie Beanie", cursive;
+        font-weight: normal;
+        font-size: 48px;
+        text-align: center;
+        padding: 12px;
+        margin: 0;
+      }
+
+      .works-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 28px;
+        margin: 28px 0;
+      }
+
+      .work-card img {
+        width: 100%;
+        object-fit: cover;
+        border-radius: 12px;
+        display: block;
+      }
+
+      .work-card,
+      .work-wide {
+        background-color: #101935;
+        border: 2px solid #C3EDFF;
+        border-radius: 20px;
+        padding: 20px;
+      }
+
+      .work-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 20px;
+      }
+
+      .tag {
+        background-color: #C3EDFF;
+        color: #101935;
+        font-size: 18px;
+        font-family: 'Dongle', sans-serif;
+        font-weight: normal;
+        padding: 2px 12px;
+        border-radius: 12px;
+      }
+
+      .work-card,
+      .work-wide p {
+        color: #C3EDFF;
+        font-size: 18px;
+        font-family: 'Dongle', sans-serif;
+        font-weight: normal;
+      }
+
+      .work-wide {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 28px;
+        align-items: center;
+        margin-bottom: 80px;
+      }
+
+      #extras {
+        scroll-margin-top: 110px;
+      }
+
+      .extra-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 28px;
+        margin: 28px 0;
+      }
+
+      .extra-card {
+        background-color: #BF9ACA;
+        color: #101935;
+        border-radius: 20px;
+        padding: 24px;
+        font-family: 'Dongle', sans-serif;
+        font-weight: normal;
+        font-size: 22px;
+      }
+
+      .bio-table {
+        width: 100%;
+        text-align: left;
+      }
+
+      .bio-table th,
+      .bio-table td {
+        padding: 6px 4px;
+        vertical-align: top;
+      }
+
+      .bio-table th {
+        width: 35%;
+        font-weight: bold;
+        padding-right: 10px;
+        font-size: 20px;
+      }
+
+      .bio-table td {
+        width: 65%;
+        font-weight: light;
+        padding-left: 10px;
+        font-size: 20px;
+        line-height: 1.1;
+      }
+
+      .extra-grid h2 {
+        color: #AF125A;
+      }
+
+      .extra-photo img {
+        border-radius: 20px;
+      }
+
+      #contact {
+        scroll-margin-top: 110px;
+      }
+
+      .contact-grid {
+        display: grid;
+        grid-template-columns: 1fr 1.5fr;
+        gap: 40px;
+        margin: 28px 0;
+      }
+
+      .contact-section h3 {
+        font-family: "Euphoria Script", cursive;
+        font-size: 40px;
+        text-align: center;
+      }
+
+      .contact-info h3 {
+        font-family: "Reenie Beanie", cursive;
+        font-size: 40px;
+      }
+
+      .contact-info p {
+        font-family: "Dongle", sans-serif;
+        font-size: 22px;
+      }
+
+      .email-link:link,
+      .email-link:visited {
+        font-family: 'Reenie Beanie', cursive;
+        font-size: 32px;
+        color: #AF125A;
+        text-decoration: underline;
+      }
+
+      .email-link:hover,
+      .email-link:active {
+        color: #101935;
+      }
+
+      .contact-form {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        background-color: #101935;
+        border-radius: 20px;
+        padding: 20px;
+        
+      }
+
+.name-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.contact-form label {
+  font-family: 'Dongle', sans-serif;
+  font-size: 22px;
+  color: #88DBDF;
+}
+
+.contact-form input[type=text],
+.contact-form input[type=email],
+.contact-form textarea {
+  width: 100%;
+  padding: 12px 16px;
+  margin: 6px 0 14px 0;
+  display: inline-block;
+  border: none;
+  border-radius: 14px;
+  box-sizing: border-box;
+  background-color: #C3EDFF;
+  color: #101935;
+  font-family: 'Dongle', sans-serif;
+  font-size: 22px;
+}
+
+.contact-form input[type=button] {
+  background-color: #AF125A; 
+  color: #FEF9FF;
+  font-family: 'Reenie Beanie', cursive;
+  font-size: 30px;
+  padding: 8px 28px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+}
+
+.contact-form input[type=button]:hover {
+  background-color: #101935;
+}
+.footer {
+  background-color: #AF125A; 
+  color: #FEF9FF;       
+  width: 100%;
+  padding: 24px;
+  margin-top: 80px;       
+}
+
+.footer-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.footer-img {
+  display: block;
+  margin-top: -80px; 
+  margin-bottom: -24px;
+}
+.footer-links {
+  display: flex;
+  gap: 30px;
+}
+
+.footer-links a:link,
+.footer-links a:visited {
+  font-family: 'Reenie Beanie', cursive;
+  font-size: 28px;
+  color: #FEF9FF;
+  text-decoration: none;
+}
+
+.footer-links a:hover,
+.footer-links a:active {
+  color: #C3EDFF; /* Pale Sky */
+  text-decoration: underline;
+}
     </style>
   </head>
   <body>
     <header class="navbar">
       <div class="container nav-container">
-        <span class="nav-logo">name name</span>
+        <span class="logo">Ananya Goyal</span>
         <nav>
           <ul class="nav-links">
             <li><a href="#home">Home</a></li>
@@ -160,10 +415,10 @@
           <img src="header.png" alt="an image of me sitting down with a few fun doodles" width="1200">
           <div class="name-overlay">
             <h1>
-              name
+              Ananya
             </h1>
             <h1>
-              name
+              Goyal
             </h1>
 
           </div>
@@ -188,8 +443,8 @@
         </div>
       </section>
       <section id="works" class="works-section">
-      <h2 class="section banner">
-        works
+        <h2 class="section-banner">
+          works
         </h2>
         <div class="works-grid">
           <div class="work-card">
@@ -203,7 +458,7 @@
             <p>this work features my graphics work for my own page in uw hip hop’s executive posts for the spring 2026 term</p>
           </div>
           <div class="work-card">
-            <img src="work_2.jpg" alt="image of a uwhh dance session f'26 term" width="325">
+            <img src="work_2.png" alt="image of a uwhh dance session f'26 term" width="325">
             <div class="work-tags">
               <span class="tag">graphics</span>
               <span class="tag">uw hip hop</span>
@@ -213,7 +468,7 @@
             <p>this work features my graphics work for suki ’s session during the fall 2026 term posted to the uw hip hop instagram page</p>
           </div>
           <div class="work-card">
-            <img src="work_3.jpg" alt="image of a uw k-dance tutorial session from the f'26 term" width="325">
+            <img src="work_3.png" alt="image of a uw k-dance tutorial session from the f'26 term" width="325">
             <div class="work-tags">
               <span class="tag">graphics</span>
               <span class="tag">uw k-dance</span>
@@ -223,7 +478,7 @@
             <p>this work features my graphics work for uw k-dance club’s second tutorial session during the fall 2026 term</p>
           </div>
           <div class="work-card">
-            <img src="work_4.jpg" alt="image of a cover sign up for uw k-dance s'26 term" width="325">
+            <img src="work_4.png" alt="image of a cover sign up for uw k-dance s'26 term" width="325">
             <div class="work-tags">
               <span class="tag">graphics</span>
               <span class="tag">uw k-dance</span>
@@ -233,7 +488,7 @@
             <p>this work features my graphics work for uw k-dance club’s cover sign ups for the spring 2025 term</p>
           </div>
           <div class="work-card">
-            <img src="work_5.jpg" alt="image of a uwhh f'26 bot term session" width="325">
+            <img src="work_5.png" alt="image of a uwhh f'26 bot term session" width="325">
             <div class="work-tags">
               <span class="tag">graphics</span>
               <span class="tag">uw hip hop</span>
@@ -243,7 +498,7 @@
             <p>this work features my graphics work for the fall 2026 beginning of term session being taught by janani and emma</p>
           </div>
           <div class="work-card">
-            <img src="work_6.jpg" alt="image of the very first uw k-dance tutorial session also bot" width="325">
+            <img src="work_6.png" alt="image of the very first uw k-dance tutorial session also bot" width="325">
             <div class="work-tags">
               <span class="tag">graphics</span>
               <span class="tag">uw k-dance</span>
@@ -253,7 +508,120 @@
             <p>this work features my graphics work for uw k-dance club’s very first tutorial during the fall 2026 term</p>
           </div>
         </div>
+        <div class="work-wide">
+          <img src="work_7.png" alt="image of tsujiri silent film thumbnail" width="540">
+          <div class="work-wide-text">
+            <p>this work features a video editing project for a second year gbda course. this project was a silent film highlighting a place and it’s surroundings over a period of time. this video showcases tsujiri, a japanese matcha cafe in waterloo, ontario</p>
+            <div class="work-tags">
+              <span class="tag">video editing</span>
+              <span class="tag">gbda 201</span>
+              <span class="tag">f'26</span>
+              <span class="tag">davinci resolve</span>
+            </div>
+          </div>
+        </div>
       </section>
+      <section id="extras" class="extra-section">
+        <h2 class="section-banner">
+          know about me
+        </h2>
+        <div class="extra-grid">
+          <div class="extra-card">
+            <h2>
+              a little more about me
+            </h2>
+            <table class="bio-table">
+              <tr>
+                <th>birthday:</th>
+                <td>February 4, 2007</td>
+              </tr>
+              <tr>
+                <th>zodiac sign:</th>
+                <td>aquarius</td>
+              </tr>
+              <tr>
+                <th>mbti:</th>
+                <td>infp</td>
+              </tr>
+              <tr>
+                <th>program:</th>
+                <td>global business and digital arts (with business, entrepreneurship and technology minor)</td>
+              </tr>
+              <tr>
+                <th>likes:</th>
+                <td>stars, fashion, learning new things, being cozy, dancing, writing, coffee, sweet treats</td>
+              </tr>
+              <tr>
+                <th>fav artists:</th>
+                <td><i>txt, rescene, itzy, stray kids, boynextdoor, tate mcrae, sabrina carpenter, ariana grande, katherine li, seori</i></td>
+              </tr>
+            </table>
+          </div>
+          <div class="extra-photo">
+            <img src="image_2.jpg" alt="half-body image of me" width="390">
+          </div>
+          <div class="extra-card">
+            <h2>
+              #contentconsumer #inspired
+            </h2>
+            <p>
+              along with my passion for creating, i also enjoy consuming content! some of my favourite things to do are listening to music, reading, watching variety shows or vlogs and playing <i>genshin impact!</i>
+              these hobbies inspire me to continue creating and also give me tons of content ideas for myself to create as well!
+            </p>
+          </div>
+        </div>
+      </section>
+      <section id="contact" class="contact-section">
+        <h2 class="section-banner">
+          contact me
+        </h2>
+        <h3>
+          let’s work together on a project !!
+        </h3>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3>
+              let's connect!
+            </h3>
+            <p>
+              feel free to reach out about projects, collaborations, or just to say hi! you can email me directly at:
+            </p>
+            <a href="mailto:a75goyal@uwaterloo.ca" class="email-link">a75goyal@uwaterloo.ca</a>
+          </div>
+        <form class="contact-form">
+  <div class="name-row">
+    <div>
+      <label for="fname">first name</label>
+      <input type="text" id="fname" name="firstname" placeholder="first name">
+    </div>
+    <div>
+      <label for="lname">last name</label>
+      <input type="text" id="lname" name="lastname" placeholder="last name">
+    </div>
+  </div>
+
+  <label for="email">email</label>
+  <input type="email" id="email" name="email" placeholder="email">
+
+  <label for="message">message</label>
+  <textarea id="message" name="message" rows="4" placeholder="message"></textarea>
+
+  <input type="button" value="submit">
+</form>
+        </div>
+      </section>
+      <footer class="footer">
+      <div class="container footer-flex">
+        
+        <span class="logo">Ananya Goyal &copy; 2026</span>
+        <img src="footer.png" alt="cutout photo of me posing cute" width="250" class="footer-img">
+        <div class="footer-links">
+             <a href="https://www.linkedin.com/in/ananya-goyal-201388371/" target="_blank">My LinkedIn</a>
+      <a href="https://www.instagram.com/g.anoneya/" target="_blank">My Instagram</a>
+      <a href="#home">Back to Top ↑</a>
+        </div>
+        </div>
+      </footer>
     </main>
   </body>
 </html>
