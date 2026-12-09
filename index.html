@@ -2,10 +2,10 @@
 <html lang="eng-CA">
   <head>
     <meta charset="UTF-8">
-    <title>name's Mini Portfolio</title>
+    <title>Ananya's Mini Portfolio</title>
+    <!-- disclaimer: i used the help of https://www.w3schools.com/ to figure out a few bulk formatting and when unsure how to solve a direct issue, i asked google which led me to google's gemini. -->
     <link href="https://fonts.googleapis.com/css2?family=Dongle&family=Euphoria+Script&family=Reenie+Beanie&display=swap" rel="stylesheet">
     <style>
-      /*dongle is sans serif and the other two fonts is cursive*/
       html {
         scroll-behavior: smooth;
       }
@@ -29,7 +29,7 @@
         width: 100%;
         position: sticky;
         top: 0;
-        z-index: 1000;
+        z-index: 1000; /*consulted with gemini*/
         padding: 12px 0;
       }
 
@@ -37,7 +37,7 @@
         width: 1200px;
         margin: 0 auto;
         display: flex;
-        justify-content: space-between;
+        justify-content: space-between;  /*consulted with gemini*/
         align-items: center;
       }
 
@@ -310,91 +310,95 @@
         background-color: #101935;
         border-radius: 20px;
         padding: 20px;
-        
+
       }
 
-.name-row {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 16px;
-}
+      .name-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+      }
+       /*referenced w3schools and consulted gemini for the contact form*/
+      .contact-form label {
+        font-family: 'Dongle', sans-serif;
+        font-size: 22px;
+        color: #88DBDF;
+      }
 
-.contact-form label {
-  font-family: 'Dongle', sans-serif;
-  font-size: 22px;
-  color: #88DBDF;
-}
+      .contact-form input[type=text],
+      .contact-form input[type=email],
+      .contact-form textarea {
+        width: 100%;
+        padding: 12px 16px;
+        margin: 6px 0 14px 0;
+        display: inline-block;
+        border: none;
+        border-radius: 14px;
+        box-sizing: border-box;
+        background-color: #C3EDFF;
+        color: #101935;
+        font-family: 'Dongle', sans-serif;
+        font-size: 22px;
+      }
 
-.contact-form input[type=text],
-.contact-form input[type=email],
-.contact-form textarea {
-  width: 100%;
-  padding: 12px 16px;
-  margin: 6px 0 14px 0;
-  display: inline-block;
-  border: none;
-  border-radius: 14px;
-  box-sizing: border-box;
-  background-color: #C3EDFF;
-  color: #101935;
-  font-family: 'Dongle', sans-serif;
-  font-size: 22px;
-}
+      .contact-form input[type=button] {
+        background-color: #AF125A;
+        color: #FEF9FF;
+        font-family: 'Reenie Beanie', cursive;
+        font-size: 30px;
+        padding: 8px 28px;
+        margin: 8px 0;
+        border: none;
+        border-radius: 15px;
+        cursor: pointer;
+      }
 
-.contact-form input[type=button] {
-  background-color: #AF125A; 
-  color: #FEF9FF;
-  font-family: 'Reenie Beanie', cursive;
-  font-size: 30px;
-  padding: 8px 28px;
-  margin: 8px 0;
-  border: none;
-  border-radius: 15px;
-  cursor: pointer;
-}
+      .contact-form input[type=button]:hover {
+        background-color: #101935;
+      }
 
-.contact-form input[type=button]:hover {
-  background-color: #101935;
-}
-.footer {
-  background-color: #AF125A; 
-  color: #FEF9FF;       
-  width: 100%;
-  padding: 24px;
-  margin-top: 80px;       
-}
+      .footer {
+        background-color: #AF125A;
+        color: #FEF9FF;
+        width: 100%;
+        padding: 24px;
+        margin-top: 80px;
+      }
 
-.footer-flex {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-.footer-img {
-  display: block;
-  margin-top: -80px; 
-  margin-bottom: -24px;
-}
-.footer-links {
-  display: flex;
-  gap: 30px;
-}
+      .footer-flex {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
 
-.footer-links a:link,
-.footer-links a:visited {
-  font-family: 'Reenie Beanie', cursive;
-  font-size: 28px;
-  color: #FEF9FF;
-  text-decoration: none;
-}
+      .footer-img {
+        display: block;
+        margin-top: -80px;
+        margin-bottom: -24px;
+      }
 
-.footer-links a:hover,
-.footer-links a:active {
-  color: #C3EDFF; /* Pale Sky */
-  text-decoration: underline;
-}
+      .footer-links {
+        display: flex;
+        gap: 30px;
+      }
+
+      .footer-links a:link,
+      .footer-links a:visited {
+        font-family: 'Reenie Beanie', cursive;
+        font-size: 28px;
+        color: #FEF9FF;
+        text-decoration: none;
+      }
+
+      .footer-links a:hover,
+      .footer-links a:active {
+        color: #C3EDFF;
+        text-decoration: underline;
+      }
     </style>
   </head>
   <body>
+    <!-- header section -->
     <header class="navbar">
       <div class="container nav-container">
         <span class="logo">Ananya Goyal</span>
@@ -424,7 +428,7 @@
           </div>
         </div>
       </section>
-
+      <!-- main about section -->
       <section id="about" class="about-section">
         <div class="two-col-grid">
           <div class="about-image">
@@ -442,6 +446,7 @@
           </div>
         </div>
       </section>
+      <!-- works section -->
       <section id="works" class="works-section">
         <h2 class="section-banner">
           works
@@ -521,6 +526,7 @@
           </div>
         </div>
       </section>
+      <!-- extra about me section -->
       <section id="extras" class="extra-section">
         <h2 class="section-banner">
           know about me
@@ -571,6 +577,7 @@
           </div>
         </div>
       </section>
+        <!-- contact section -->
       <section id="contact" class="contact-section">
         <h2 class="section-banner">
           contact me
@@ -588,38 +595,40 @@
             </p>
             <a href="mailto:a75goyal@uwaterloo.ca" class="email-link">a75goyal@uwaterloo.ca</a>
           </div>
-        <form class="contact-form">
-  <div class="name-row">
-    <div>
-      <label for="fname">first name</label>
-      <input type="text" id="fname" name="firstname" placeholder="first name">
-    </div>
-    <div>
-      <label for="lname">last name</label>
-      <input type="text" id="lname" name="lastname" placeholder="last name">
-    </div>
-  </div>
+          <!-- i used w3schools.com to see how i can build a form (https://www.w3schools.com/css/css_forms.asp) and consulted gemini for the contact form-->
+          <form class="contact-form">
+            <div class="name-row">
+              <div>
+                <label for="fname">first name</label>
+                <input type="text" id="fname" name="firstname" placeholder="first name">
+              </div>
+              <div>
+                <label for="lname">last name</label>
+                <input type="text" id="lname" name="lastname" placeholder="last name">
+              </div>
+            </div>
 
-  <label for="email">email</label>
-  <input type="email" id="email" name="email" placeholder="email">
+            <label for="email">email</label>
+            <input type="email" id="email" name="email" placeholder="email">
 
-  <label for="message">message</label>
-  <textarea id="message" name="message" rows="4" placeholder="message"></textarea>
+            <label for="message">message</label>
+            <textarea id="message" name="message" rows="4" placeholder="message"></textarea>
 
-  <input type="button" value="submit">
-</form>
+            <input type="button" value="submit">
+          </form>
         </div>
+        <!-- footer section -->
       </section>
       <footer class="footer">
-      <div class="container footer-flex">
-        
-        <span class="logo">Ananya Goyal &copy; 2026</span>
-        <img src="footer.png" alt="cutout photo of me posing cute" width="250" class="footer-img">
-        <div class="footer-links">
-             <a href="https://www.linkedin.com/in/ananya-goyal-201388371/" target="_blank">My LinkedIn</a>
-      <a href="https://www.instagram.com/g.anoneya/" target="_blank">My Instagram</a>
-      <a href="#home">Back to Top ↑</a>
-        </div>
+        <div class="container footer-flex">
+
+          <span class="logo">Ananya Goyal &copy; 2026</span>
+          <img src="footer.png" alt="cutout photo of me posing cute" width="250" class="footer-img">
+          <div class="footer-links">
+            <a href="https://www.linkedin.com/in/ananya-goyal-201388371/" target="_blank">My LinkedIn</a>
+            <a href="https://www.instagram.com/g.anoneya/" target="_blank">My Instagram</a>
+            <a href="#home">Back to Top ↑</a>
+          </div>
         </div>
       </footer>
     </main>
